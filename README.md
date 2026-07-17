@@ -3,7 +3,7 @@
 Welcome to my personal portfolio website! This project showcases my skills, web design projects, and journey as a developer. 
 
 ## 🚀 Live Demo
-You can view the live website here: [Insert your GitHub Pages link here]
+You can view the live website here: https://ayesha-rahman-studio-project.vercel.app/
 
 ## 🛠️ Technologies Used
 * **HTML5** - Structuring the web content
